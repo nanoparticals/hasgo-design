@@ -1,0 +1,7 @@
+out = "../runs/smoke"
+device = "cpu"
+algorithms = ["GA", "PSO", "ABC", "ACOR"]
+epochs = 3
+population = 10
+seed = 12345
+smoke = true

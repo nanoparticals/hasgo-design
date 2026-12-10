@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hasgo-fig2a"
+version = "0.1.0"
+description = "Modular Pd–O surface optimization benchmark inspired by HASGO Figure 2a"
+requires-python = ">=3.11"
+dependencies = ["ase==3.25.0", "mealpy==3.0.3", "numpy>=1.24,<2", "matplotlib>=3.9,<4"]
+
+[project.optional-dependencies]
+mace = ["mace-torch==0.3.14"]
+d3 = ["torch-dftd"]
+
+[project.scripts]
+hasgo-fig2a = "hasgo_fig2a.main:main"
+
+[tool.setuptools.packages.find]
+include = ["hasgo_fig2a*"]

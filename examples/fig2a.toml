@@ -1,0 +1,10 @@
+out = "../runs/fig2a"
+cache = "../.cache/hasgo-fig2a"
+device = "cuda"
+algorithms = ["HS", "BBO", "GA", "GWO", "WOA", "IGWO", "PSO", "MVO", "ABC", "ACOR"]
+epochs = 500
+population = 20
+seed = 12345
+hs_bandwidth = 0.05
+relax_steps = 200
+fmax = 0.10
